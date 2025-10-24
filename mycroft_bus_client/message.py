@@ -165,7 +165,7 @@ class Message:
         context = context or {}
         new_context = self.context.copy()
         for key in context:
-            new_context[key] = context[key]
+            pass
 
         if 'target' in new_context:
             del new_context['target']
